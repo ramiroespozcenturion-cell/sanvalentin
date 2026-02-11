@@ -76,21 +76,24 @@
     <script>
         function generateInvitation() {
             const name = document.getElementById('nameInput').value.trim();
+
             if (name === '') {
                 alert('Por favor, ingresa un nombre.');
                 return;
             }
+
             const messages = [
-                Querida ${name}, 💖<br>Este San Valentín quiero compartir momentos especiales contigo. ¿Aceptas ser mi San Valentín?,
-                Hola ${name}! 🌹<br>Me encantaría pasar este día contigo. ¿Quieres ser mi San Valentín?,
-                ¡Feliz Día de San Valentín, ${name}! 💌<br>Sería increíble tener tu compañía este día. ¿Me acompañas?,
-                Querida ${name}, 🎀<br>Este San Valentín mi deseo es que estés a mi lado. ¿Quieres ser mi San Valentín?
+                `Querida ${name}, 💖<br>Este San Valentín quiero compartir momentos especiales contigo. ¿Aceptas ser mi San Valentín?`,
+                `Hola ${name}! 🌹<br>Me encantaría pasar este día contigo. ¿Quieres ser mi San Valentín?`,
+                `¡Feliz Día de San Valentín, ${name}! 💌<br>Sería increíble tener tu compañía este día. ¿Me acompañas?`,
+                `Querida ${name}, 🎀<br>Este San Valentín mi deseo es que estés a mi lado. ¿Quieres ser mi San Valentín?`
             ];
+
             const message = messages[Math.floor(Math.random() * messages.length)];
+
             document.getElementById('message').innerHTML = message;
             document.getElementById('invitation').style.display = 'block';
         }
     </script>
 </body>
 </html>
-
